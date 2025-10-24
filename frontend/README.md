@@ -22,3 +22,6 @@ no
 
 npm run dev
 
+# dependencia para buscar URL
+npm install axios
+
